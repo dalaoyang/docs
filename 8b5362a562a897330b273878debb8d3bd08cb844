@@ -1,0 +1,19 @@
+src/pages/docs/skills/guides/publish-and-move-labels.mdx
+  s_45c5f7888a67ff::t_44e5a36f58123a 95-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8b5362a562a897330b273878debb8d3bd08cb844",
+  "prompts": {},
+  "sessions": {
+    "s_45c5f7888a67ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2699e-012f-7d41-859f-095a1bb20de3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yyyangyang <yyyangyang@didiglobal.com>"
+    }
+  }
+}
